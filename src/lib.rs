@@ -71,3 +71,5 @@ pub trait TimeoutAfterFirstExt: Sized + Stream {
         }
     }
 }
+
+impl<S: Stream> TimeoutAfterFirstExt for S {}
